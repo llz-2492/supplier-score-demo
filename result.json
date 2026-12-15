@@ -1,0 +1,189 @@
+{
+  "weights": {
+    "quality": 0.35,
+    "delivery": 0.25,
+    "cost": 0.25,
+    "service": 0.15
+  },
+  "norm_mode": "target",
+  "indicators": {
+    "pass_rate": {
+      "dimension": "quality",
+      "direction": "positive"
+    },
+    "incidents": {
+      "dimension": "quality",
+      "direction": "negative"
+    },
+    "otd": {
+      "dimension": "delivery",
+      "direction": "positive"
+    },
+    "accuracy": {
+      "dimension": "delivery",
+      "direction": "positive"
+    },
+    "price_variance": {
+      "dimension": "cost",
+      "direction": "negative"
+    },
+    "response_time": {
+      "dimension": "service",
+      "direction": "negative"
+    },
+    "service_score": {
+      "dimension": "service",
+      "direction": "positive"
+    }
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "供应商A",
+      "grade": "A",
+      "total": 95.31,
+      "dimensions": {
+        "quality": 100.0,
+        "delivery": 100.0,
+        "cost": 81.25,
+        "service": 100.0
+      }
+    },
+    {
+      "rank": 2,
+      "name": "供应商C",
+      "grade": "A",
+      "total": 95.31,
+      "dimensions": {
+        "quality": 100.0,
+        "delivery": 100.0,
+        "cost": 81.25,
+        "service": 100.0
+      }
+    },
+    {
+      "rank": 3,
+      "name": "供应商H",
+      "grade": "A",
+      "total": 92.78,
+      "dimensions": {
+        "quality": 100.0,
+        "delivery": 97.61,
+        "cost": 79.12,
+        "service": 90.62
+      }
+    },
+    {
+      "rank": 4,
+      "name": "供应商G",
+      "grade": "D",
+      "total": 64.94,
+      "dimensions": {
+        "quality": 40.0,
+        "delivery": 100.0,
+        "cost": 43.75,
+        "service": 100.0
+      }
+    },
+    {
+      "rank": 5,
+      "name": "供应商B",
+      "grade": "D",
+      "total": 60.88,
+      "dimensions": {
+        "quality": 40.0,
+        "delivery": 50.0,
+        "cost": 100.0,
+        "service": 62.5
+      }
+    },
+    {
+      "rank": 6,
+      "name": "供应商K",
+      "grade": "D",
+      "total": 60.88,
+      "dimensions": {
+        "quality": 40.0,
+        "delivery": 50.0,
+        "cost": 100.0,
+        "service": 62.5
+      }
+    },
+    {
+      "rank": 7,
+      "name": "供应商J",
+      "grade": "D",
+      "total": 60.66,
+      "dimensions": {
+        "quality": 30.0,
+        "delivery": 50.0,
+        "cost": 100.0,
+        "service": 84.38
+      },
+      "financial_risk_warning": "低价可能被短账期的资金占用成本抵消"
+    },
+    {
+      "rank": 8,
+      "name": "供应商E",
+      "grade": "D",
+      "total": 60.56,
+      "dimensions": {
+        "quality": 40.0,
+        "delivery": 50.0,
+        "cost": 87.5,
+        "service": 81.25
+      }
+    },
+    {
+      "rank": 9,
+      "name": "供应商I",
+      "grade": "D",
+      "total": 52.01,
+      "dimensions": {
+        "quality": 20.0,
+        "delivery": 46.28,
+        "cost": 100.0,
+        "service": 56.25
+      }
+    },
+    {
+      "rank": 10,
+      "name": "供应商D",
+      "grade": "D",
+      "total": 45.36,
+      "dimensions": {
+        "quality": 10.0,
+        "delivery": 48.67,
+        "cost": 100.0,
+        "service": 31.25
+      },
+      "financial_risk_warning": "低价可能被短账期的资金占用成本抵消"
+    },
+    {
+      "rank": 11,
+      "name": "供应商L",
+      "grade": "D",
+      "total": 42.64,
+      "dimensions": {
+        "quality": 20.0,
+        "delivery": 42.56,
+        "cost": 100.0,
+        "service": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "name": "供应商F",
+      "grade": "D",
+      "total": 20.77,
+      "dimensions": {
+        "quality": 20.0,
+        "delivery": 42.56,
+        "cost": 12.5,
+        "service": 0.0
+      },
+      "compliance_override": true,
+      "compliance_downgraded": true
+    }
+  ]
+}
